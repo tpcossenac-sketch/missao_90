@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 35px;
+    font-weight: bold;
+    transition: color 0.2s;
+    /* para suavizar a mudança de cor no hover */
+}
+
+nav a:hover {
+    color: #ff0000;
+
+}
+
+.destaque {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.divona-servicos {
+    display: grid;
+    gap: 20px;
+    flex-wrap: wrap;
+    /*Para permitir que os itens quebrem para a próxima linha em telas menores.*/
+    grid-template-columns: repeat(4, 1fr);
+    /*Cria 4 colunas de larguras iguais*/
+
+}
+
+.divinha-servico {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    min-width: 250px;
+    /*Garante que cada serviço tenha uma largura mínima*/
+}
+
+section h2 {
+    margin-bottom: 20px;
+    /*espaçamento entre o título e o conteúdo*/
+    color: rgb(79, 79, 99);
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    min-height: 120px;
+    /*aumenta a altura do campo de mensagem*/
+    resize: vertical;
+    /*permite que usuário redimensione a altura da textearea*/
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnLimpar {
+    background-color: #ff2222;
+}
+
+#btnEnviar {
+    background-color: #ff2222;
+}
+
+footer{
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    width: 100%;
+}
